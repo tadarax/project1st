@@ -1,1 +1,1 @@
-# project1st
+# project1 Мой первый проект
